@@ -4,12 +4,12 @@ This document outlines the complete technical stack for Reverb Pusher, a self-ho
 
 ## Framework & Runtime
 
-- **Application Framework:** Laravel 12
-- **Language/Runtime:** PHP 8.3
+- **Application Framework:** Laravel 13
+- **Language/Runtime:** PHP 8.5 (8.3 or later)
 - **Package Manager:** Composer
 - **WebSocket Server:** Laravel Reverb (official Laravel WebSocket server)
 
-**Rationale:** Laravel 12 provides a mature, well-documented framework with excellent ecosystem support. Laravel Reverb offers native WebSocket capabilities with Pusher protocol compatibility, eliminating the need for external WebSocket servers while maintaining developer familiarity.
+**Rationale:** Laravel 13 provides a mature, well-documented framework with excellent ecosystem support. Laravel Reverb offers native WebSocket capabilities with Pusher protocol compatibility, eliminating the need for external WebSocket servers while maintaining developer familiarity.
 
 ## Frontend
 
