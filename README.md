@@ -1,6 +1,6 @@
 # Reverb Pusher
 
-A self-hosted, Pusher-compatible WebSocket server built on Laravel 12 and [Laravel Reverb](https://reverb.laravel.com). Designed for teams and organisations that want full control over their real-time infrastructure without relying on a third-party SaaS. Manage multiple Reverb apps through a Filament admin panel, connect your existing Laravel applications using the standard Pusher protocol, and optionally manage apps programmatically via a REST API.
+A self-hosted, Pusher-compatible WebSocket server built on Laravel 13 and [Laravel Reverb](https://reverb.laravel.com). Designed for teams and organisations that want full control over their real-time infrastructure without relying on a third-party SaaS. Manage multiple Reverb apps through a Filament admin panel, connect your existing Laravel applications using the standard Pusher protocol, and optionally manage apps programmatically via a REST API.
 
 This project is under active development. Documentation and features will continue to be refined.
 
@@ -315,7 +315,7 @@ Directory: `/home/forge/your.websockets.server.domain/`
 Command:
 
 ```bash
-php8.4 artisan reverb:start --host=0.0.0.0 --port=8080
+php8.5 artisan reverb:start --host=0.0.0.0 --port=8080
 ```
 
 ## Create a User
@@ -323,5 +323,5 @@ php8.4 artisan reverb:start --host=0.0.0.0 --port=8080
 ```bash
 php artisan make:filament-user
 
-php8.4 artisan make:filament-user
+php8.5 artisan make:filament-user
 ```

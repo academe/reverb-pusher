@@ -39,7 +39,7 @@ Unlike hosted services like Pusher or Ably, we provide complete infrastructure o
 Unlike running separate WebSocket servers for each application, we provide a unified admin interface (Filament panel) for managing credentials, origins, and configurations across all your apps. This enables efficient management at scale while maintaining proper separation between the WebSocket server and consuming applications.
 
 ### Built on Proven Laravel Stack
-Unlike custom WebSocket solutions that require specialized knowledge, we leverage Laravel 12 and Laravel Reverb - battle-tested technologies that Laravel developers already know. This reduces learning curve, simplifies deployment, and ensures compatibility with standard Laravel hosting environments like Forge.
+Unlike custom WebSocket solutions that require specialized knowledge, we leverage Laravel 13 and Laravel Reverb - battle-tested technologies that Laravel developers already know. This reduces learning curve, simplifies deployment, and ensures compatibility with standard Laravel hosting environments like Forge.
 
 ## Key Features
 
